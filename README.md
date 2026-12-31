@@ -1,10 +1,10 @@
 # Prism Arc Carousel
 
-[![Prism Arc Carousel preview](docs/preview.gif)](https://github.com/amasun/prism-arc-carousel/releases/latest/download/prism-arc-carousel.mp4)
+[![Prism Arc Carousel preview](docs/preview.gif)](https://amasun.github.io/prism-arc-carousel/)
 
 A WebGL2 photo carousel with no runtime dependencies. Photos drift along an arc, dissolve into dust at both ends, and send prismatic light toward the button. An ASCII rendering of the top photo glows behind them.
 
-**[Live demo](https://amasun.github.io/prism-arc-carousel/)** · **[Watch the video (1080p60)](https://github.com/amasun/prism-arc-carousel/releases/latest/download/prism-arc-carousel.mp4)** · **[Download the offline demo](https://github.com/amasun/prism-arc-carousel/releases/latest/download/prism-arc-carousel.html)**
+**[Live demo](https://amasun.github.io/prism-arc-carousel/)**
 
 ## Use it
 
