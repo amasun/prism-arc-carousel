@@ -1,0 +1,15 @@
+@import '../hero.css';
+@import './panel.css';
+
+body { display: flex; flex-direction: column; height: 100dvh; margin: 0; background: #121212; -webkit-font-smoothing: antialiased; }
+body[data-fit] { background: #000; --hero-font: system-ui, sans-serif; --hero-title-font: system-ui, sans-serif; }
+body[data-theme='light'] { background: #fff; }
+[data-hero-viewport] { flex: 1; min-height: 0; overflow: hidden auto; }
+/* 上下留白 1:2，画面略靠上 */
+body[data-fit] [data-hero-viewport] { display: grid; grid-template-rows: 1fr auto 2fr; }
+body[data-fit] #mount { grid-row: 2; min-width: 0; }
+
+.github-link { position: fixed; z-index: 1; top: 16px; right: 20px; display: flex; align-items: center; gap: 7px; color: #fff; font: 500 13px/20px system-ui, sans-serif; text-decoration: none; opacity: .72; transition: opacity .15s; }
+body[data-theme='light'] .github-link { color: #111; }
+.github-link:is(:hover, :focus-visible) { opacity: 1; }
+.github-link svg { width: 18px; height: 18px; fill: currentColor; }
