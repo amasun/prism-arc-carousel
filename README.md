@@ -64,6 +64,10 @@ Code comments are in Chinese.
 
 The visual effect is modelled on the hero of [Jimeng Style Lab](https://jimeng.jianying.com/ai-tool/style-lab), studied from the public page and rewritten as a reusable component. This project is not affiliated with Jimeng and includes none of its images or fonts. The demo pictures were generated with code for this repository.
 
+## License
+
+[MIT](LICENSE)
+
 ## 中文说明
 
 零运行时依赖的 WebGL2 照片轮播组件：照片沿圆弧漂移，在两端溶解成颗粒，并向按钮投射棱镜光束，背后是当前照片的字符画。
